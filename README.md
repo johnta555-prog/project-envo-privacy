@@ -1,6 +1,6 @@
 # Privacy Policy for Project Envo
 
-Last updated: December 30, 2026
+Last updated: December 31, 2026
 
 Project Envo is a VR game made by RTTC ("we"). This page says what the game does with information about you.
 
@@ -22,7 +22,7 @@ Project Envo is a VR game made by RTTC ("we"). This page says what the game does
 
 **Voice.** Your microphone is off until you turn it on, and it only works in a room. While it is on, your voice is sent live to players near you in the game. We do not record, store or listen to it.
 
-**Reports.** If you report a player, we receive your player number, theirs, the reason you chose, the version of the game and the time. We use this only to look into the report and to keep players safe.
+**Reports.** If you report a player, we receive your player number, theirs, the reason you chose, the version of the game and the time. We use this only to look into the report and to keep players safe. You can also report somebody with the Meta button on your headset. Such a report goes through Meta, with what you choose and write in Meta's form, to our support email. We use it for the same purpose.
 
 **Saved game.** Your coins, items, settings and the numbers of players you have muted are saved on your own device. If you got the game from the Meta Horizon Store and cloud backup is on in your headset, Meta also keeps an encrypted backup of them, so that you get them back when you install the game again. You can turn that off in the settings of your headset. We cannot see your saved game or the backup.
 
@@ -32,7 +32,7 @@ Project Envo is a VR game made by RTTC ("we"). This page says what the game does
 
 Online rooms and reports run on **Epic Online Services** by Epic Games. Epic's privacy policy: https://www.epicgames.com/site/privacypolicy
 
-If you get the game from the **Meta Horizon Store**, Meta handles your store account and anything you buy there under its own privacy policy: https://www.meta.com/legal/privacy-policy/
+If you get the game from the **Meta Horizon Store**, Meta handles your store account, anything you buy there and the reports you send with the Meta button under its own privacy policy: https://www.meta.com/legal/privacy-policy/
 
 We do not sell your information or share it with anybody else.
 
